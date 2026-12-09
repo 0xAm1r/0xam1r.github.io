@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Amirhossein Naeimi</title>
+  <desc id="description">Computer Engineer and Machine Learning portfolio</desc>
+  <rect width="1200" height="630" fill="#000" />
+  <path d="M72 72H1128" stroke="#383838" />
+  <text x="72" y="268" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="-2">Amirhossein Naeimi</text>
+  <text x="72" y="350" fill="#ababab" font-family="Arial, Helvetica, sans-serif" font-size="42">Computer Engineer · Machine Learning</text>
+  <text x="72" y="554" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">am1r.net</text>
+</svg>

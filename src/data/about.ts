@@ -26,7 +26,8 @@ export const about = {
           'keeping them running, handling the SSL and the security patches.',
         'From 2022 to 2024 I taught English to Navy recruits during military ' +
           'service. I wrote the curriculum and the materials.',
-        "I moved out of web development because it's boring and not impactful.",
+        'I moved from web development toward machine learning because I wanted ' +
+          'to work on problems with more scientific depth and impact.',
       ],
     },
     {
@@ -34,15 +35,13 @@ export const about = {
       paragraphs: [
         'I want to work in the fields that bring machine learning and neuroscience ' +
           'together. The connection between biology and AI is what attracts me most.',
-        "I'm admitted to the M.Sc. in Computer Engineering for Intelligent Systems " +
-          "at the University of Verona, starting October 2026.",
       ],
     },
     {
       title: 'Obsession',
       paragraphs: [
-        "More than anything, I'm obsessed with how to advance AI to reach what " +
-          'seems impossible.',
+        'I keep coming back to one question: which ideas from biological intelligence ' +
+          'can help us build better learning systems?',
       ],
     },
   ] satisfies AboutBlock[],

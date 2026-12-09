@@ -6,7 +6,7 @@ interface Props {
 }
 
 const { contact } = Astro.props;
-const isExternal = !/^(mailto:|tel:)/.test(contact.href);
+const isExternal = /^https?:\/\//.test(contact.href);
 ---
 
 <!--email_off-->

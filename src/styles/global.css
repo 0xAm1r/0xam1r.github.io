@@ -511,6 +511,11 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: 600; }
   .footer__cta { font-size: 20px; }
 }
 
+@media (max-width: 600px) {
+  .masthead { display: grid; }
+  .masthead__nav { justify-content: flex-start; flex-wrap: wrap; }
+}
+
 /* ============================================================
    Print — a CV site should print like a CV
    ============================================================ */

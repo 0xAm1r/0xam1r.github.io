@@ -22,14 +22,15 @@ export const cv = {
 
   /* Drafted from your CV. Rewrite in your own words. */
   summary:
-    'Computer engineer working in machine learning — transformer models for ' +
-    'entity recognition, CNNs for image segmentation. Earlier, three years ' +
-    'building and securing production web applications.',
+    'Computer engineer focused on machine learning — fine-tuning transformer ' +
+    'models for entity recognition and building CNNs for image segmentation. ' +
+    'Previously spent three years building and securing production web applications.',
 
   contacts: [
     { label: 'Naeimii.amirhossein@gmail.com', href: 'mailto:Naeimii.amirhossein@gmail.com' },
     { label: 'github.com/0xAm1r',             href: 'https://github.com/0xAm1r' },
     { label: 'am1r.net/blog',                 href: '/blog' },
+    { label: 'Download CV (PDF)',              href: '/amirhossein-naeimi-cv.pdf' },
   ] satisfies Contact[],
 
   experience: [
@@ -49,9 +50,9 @@ export const cv = {
       dates: 'April 2019 – December 2021',
       location: 'Rasht, Iran',
       bullets: [
-        'Built and maintained responsive web applications at 99.9% uptime.',
-        'Cut average page load times by reworking site architecture and caching.',
-        'Handled site security: SSL, firewall configuration, and vulnerability patching.',
+        'Built and maintained responsive web applications for freelance clients.',
+        'Improved performance through architecture and caching changes.',
+        'Managed deployment security, including SSL, firewall configuration, and vulnerability patching.',
       ],
     },
   ] satisfies Job[],
@@ -63,18 +64,17 @@ export const cv = {
       url: 'https://github.com/0xAm1r/Transformer_NER',
       urlLabel: 'github.com/0xAm1r/Transformer_NER',
       bullets: [
-        'Transformer-based model in TensorFlow and Keras that extracts and classifies entities from unstructured text.',
-        'Implemented custom attention mechanisms, with NumPy and Pandas handling preprocessing.',
-        'Reached a 0.92 F1 score.',
+        'Fine-tuned DistilBERT with TensorFlow for named-entity recognition on an annotated resume dataset.',
+        'Built preprocessing to clean span annotations and align entity labels with subword tokens.',
+        'Added inference and sequence-labeling evaluation with seqeval.',
       ],
     },
     {
       title: 'Image Segmentation with CNNs',
       dates: 'June 2025',
       bullets: [
-        'Convolutional network in TensorFlow performing semantic segmentation on self-driving car datasets.',
-        'Implemented a U-Net architecture.',
-        'Applied dropout and batch normalisation to reduce overfitting and improve generalisation.',
+        'Trained a U-Net model in TensorFlow for semantic segmentation of self-driving-car scenes.',
+        'Used dropout and batch normalisation to control overfitting.',
       ],
     },
   ] satisfies Project[],
@@ -88,12 +88,6 @@ export const cv = {
   ] satisfies SkillSet[],
 
   education: [
-    {
-      school: 'University of Verona',
-      dates: 'Admitted · October 2026 start',
-      location: 'Verona, Italy',
-      degree: 'M.Sc. Computer Engineering for Intelligent Systems',
-    },
     {
       school: 'Academic Center for Education, Culture and Research (ACECR)',
       dates: 'September 2014 – February 2019',

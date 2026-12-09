@@ -8,9 +8,26 @@ import ExperienceItem from '../components/ExperienceItem.astro';
 import ProjectItem from '../components/ProjectItem.astro';
 import SkillGroup from '../components/SkillGroup.astro';
 import { cv } from '../data/cv';
+
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: cv.name,
+  url: 'https://am1r.net/',
+  email: 'mailto:Naeimii.amirhossein@gmail.com',
+  jobTitle: cv.role,
+  sameAs: ['https://github.com/0xAm1r', 'https://twitter.com/realamirnaeimi'],
+  knowsAbout: [
+    'Machine learning',
+    'Named-entity recognition',
+    'Computer vision',
+    'TensorFlow',
+    'PyTorch',
+  ],
+};
 ---
 
-<Base title={`${cv.name} — ${cv.role}`} description={cv.summary}>
+<Base title={`${cv.name} — ${cv.role}`} description={cv.summary} schema={personSchema}>
   <div class="page">
     <Masthead current="cv" />
 

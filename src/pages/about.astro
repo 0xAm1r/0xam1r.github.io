@@ -6,6 +6,8 @@ import Section from '../components/Section.astro';
 import Footer from '../components/Footer.astro';
 import { cv } from '../data/cv';
 import { about } from '../data/about';
+
+const isExternal = (href: string) => /^https?:\/\//.test(href);
 ---
 
 <Base title={`About — ${cv.name}`} description={about.blurb}>
@@ -38,7 +40,11 @@ import { about } from '../data/about';
               {
                 about.elsewhere.map((link) => (
                   <li>
-                    <a href={link.href} target="_blank" rel="noopener noreferrer">
+                    <a
+                      href={link.href}
+                      target={isExternal(link.href) ? '_blank' : undefined}
+                      rel={isExternal(link.href) ? 'noopener noreferrer' : undefined}
+                    >
                       {link.label} <span class="arrow">↗</span>
                     </a>
                   </li>

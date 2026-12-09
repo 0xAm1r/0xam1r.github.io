@@ -5,7 +5,7 @@ import Footer from '../components/Footer.astro';
 import { cv } from '../data/cv';
 ---
 
-<Base title={`Not found — ${cv.name}`} description="That page doesn't exist.">
+<Base title={`Not found — ${cv.name}`} description="That page doesn't exist." noindex>
   <div class="page">
     <Masthead />
 

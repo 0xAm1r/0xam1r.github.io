@@ -4,12 +4,25 @@ import Masthead from '../../components/Masthead.astro';
 import Section from '../../components/Section.astro';
 import Footer from '../../components/Footer.astro';
 import { blog } from '../../data/blog';
+import { cv } from '../../data/cv';
 import { getPosts, postPath, formatDate, excerpt } from '../../lib/posts';
 
 const posts = await getPosts();
+const blogSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Blog',
+  name: blog.name,
+  description: blog.tagline,
+  url: 'https://am1r.net/blog',
+  author: {
+    '@type': 'Person',
+    name: cv.name,
+    url: 'https://am1r.net/',
+  },
+};
 ---
 
-<Base title={`${blog.name} — writing`} description={blog.tagline}>
+<Base title={`${blog.name} — writing`} description={blog.tagline} ogType="website" schema={blogSchema}>
   <div class="page">
     <Masthead current="blog" />
 

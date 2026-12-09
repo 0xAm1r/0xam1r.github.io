@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Masthead from '../../components/Masthead.astro';
 import Footer from '../../components/Footer.astro';
 import { blog } from '../../data/blog';
+import { cv } from '../../data/cv';
 import { getPosts, postPath, formatDate, excerpt } from '../../lib/posts';
 
 export async function getStaticPaths() {
@@ -17,9 +18,29 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 const description = post.data.description ?? excerpt(post.body ?? '', 155);
+const publishedTime = post.data.date.toISOString();
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.data.title,
+  description,
+  datePublished: publishedTime,
+  mainEntityOfPage: new URL(postPath(post.id), Astro.site ?? 'https://am1r.net').href,
+  author: {
+    '@type': 'Person',
+    name: cv.name,
+    url: new URL('/', Astro.site ?? 'https://am1r.net').href,
+  },
+};
 ---
 
-<Base title={`${post.data.title} — ${blog.name}`} description={description} ogType="article">
+<Base
+  title={`${post.data.title} — ${blog.name}`}
+  description={description}
+  ogType="article"
+  publishedTime={publishedTime}
+  schema={articleSchema}
+>
   <div class="page">
     <Masthead current="blog" />
 
