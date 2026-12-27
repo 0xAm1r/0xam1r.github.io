@@ -1,5 +1,6 @@
 ---
 import { cv } from '../data/cv';
+import { homePath, publishPortfolio } from '../site.mjs';
 
 const NAV = [
   { key: 'cv', label: 'CV', href: '/' },
@@ -24,14 +25,14 @@ const NameTag = current === 'cv' ? 'h1' : 'p';
 <header class="masthead">
   <div>
     <NameTag class="masthead__name">
-      {current === 'cv' ? <>{cv.name},</> : <a href="/">{cv.name},</a>}
+      {current === 'cv' ? <>{cv.name},</> : <a href={homePath}>{cv.name},</a>}
     </NameTag>
     <p class="masthead__role">{cv.role}</p>
   </div>
 
   <nav class="masthead__nav">
     {
-      NAV.map((item) =>
+      NAV.filter((item) => publishPortfolio || item.key === 'blog').map((item) =>
         item.key === current ? (
           <span class="masthead__nav-current" aria-current="page">{item.label}</span>
         ) : (

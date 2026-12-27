@@ -1,7 +1,19 @@
 # am1r.net
 
-Personal site — CV at `/`, writing at `/blog`, about at `/about`. Built with
-[Astro](https://astro.build); the output is static HTML.
+Personal site built with [Astro](https://astro.build). Writing lives at `/blog/`.
+
+## Publishing the portfolio
+
+Set `publishPortfolio` in [src/site.mjs](src/site.mjs) and push to `gh-pages`.
+
+- `false` publishes the blog and redirects `/` to `/blog/`. The About page
+  and CV download are absent from the build.
+- `true` restores the CV at `/`, the About page at `/about/`, the PDF at its
+  original URL, and the navigation links.
+
+The page templates and PDF stay in `src/portfolio/`. Keep the PDF there,
+since everything in `public/` is published in both modes. This switch only
+controls the website. Files tracked in a public Git repository remain public.
 
 ## Run it
 

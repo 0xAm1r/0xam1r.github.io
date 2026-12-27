@@ -20,7 +20,7 @@ from reportlab.platypus import (
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "public" / "amirhossein-naeimi-cv.pdf"
+OUTPUT = ROOT / "src" / "portfolio" / "amirhossein-naeimi-cv.pdf"
 
 INK = colors.HexColor("#111111")
 MUTED = colors.HexColor("#666666")
